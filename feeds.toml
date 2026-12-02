@@ -104,3 +104,15 @@ dateSelector = "p"
 dateFormat = "MMM d, yyyy"
 waitUntil = "load"
 waitForSelector = "main ul li"
+
+[fox]
+# Listing is server-rendered; each post is an <a href="/blog/..."> card.
+# Header's first span is a category badge; the date is the last span.
+url = "https://indiefox.me/blog"
+title = "Fox (Indie Fox) — Blog"
+entrySelector = "a[href^='/blog/']"
+titleSelector = "[data-slot='card-title']"
+linkSelector = "*"
+contentSelector = "[data-slot='card-description']"
+dateSelector = "[data-slot='card-header'] > span:last-child"
+dateFormat = "yyyy/MM/dd"
