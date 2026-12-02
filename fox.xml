@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://indiefox.me/blog</id>
+    <title>Fox (Indie Fox) — Blog</title>
+    <updated>2026-12-02T04:06:35.920Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <icon>https://indiefox.me/favicon-32x32.png</icon>
+    <entry>
+        <title type="html"><![CDATA[2025年的年终总结]]></title>
+        <id>https://indiefox.me/blog/2025</id>
+        <link href="https://indiefox.me/blog/2025"/>
+        <updated>2026-01-03T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[2025年的年终总结，回顾过去独立开发之路，展望未来产品出海规划]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[海外支付平台Creem注册教程]]></title>
+        <id>https://indiefox.me/blog/creem</id>
+        <link href="https://indiefox.me/blog/creem"/>
+        <updated>2025-03-23T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[不用护照，不用港卡，不用注册公司，20分钟搞定海外收款，直接支付宝到账！本文主要介绍Creem注册流程，整个过程很简单，只需身份证和支付宝。]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[个人知识库搭建教程]]></title>
+        <id>https://indiefox.me/blog/obsidian</id>
+        <link href="https://indiefox.me/blog/obsidian"/>
+        <updated>2025-02-03T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[本文介绍如何基于DeepSeek V3模型+Obsidian搭建个人知识库，效果就是你可以对Obsidian工作区的笔记进行提问，让AI帮你梳理和总结。]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dokploy的极简教程]]></title>
+        <id>https://indiefox.me/blog/dokploy</id>
+        <link href="https://indiefox.me/blog/dokploy"/>
+        <updated>2025-01-25T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[本文介绍如何在个人服务器上安装、配置和使用dokploy，实现Github项目利用Github Actions自动编译构建镜像、Dokploy自动拉取镜像部署上线。]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[搭建免费的企业邮箱]]></title>
+        <id>https://indiefox.me/blog/email</id>
+        <link href="https://indiefox.me/blog/email"/>
+        <updated>2025-01-01T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[本文介绍如何使用Gmail+Resend+Cloudflare搭建免费的企业邮箱，不仅支持接收企业域名邮件，同时支持发送企业域名邮件。]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[开源独立开发者导航站]]></title>
+        <id>https://indiefox.me/blog/directory</id>
+        <link href="https://indiefox.me/blog/directory"/>
+        <updated>2024-12-30T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[2024年12月，独立开发者导航站开源。独立开发者导航站，是一个功能完善的导航站，你可以在这里发掘最优秀的产品工具，和其他独立开发者的产品，助力你快速发布你的下一个应用。]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[开源海棠诗社]]></title>
+        <id>https://indiefox.me/blog/haitang</id>
+        <link href="https://indiefox.me/blog/haitang"/>
+        <updated>2024-12-01T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[2024年7月，开源海棠诗社，古诗词的数字桃源。]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[一个副业应用的开发心得]]></title>
+        <id>https://indiefox.me/blog/shijing</id>
+        <link href="https://indiefox.me/blog/shijing"/>
+        <updated>2024-11-01T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[本文介绍一个副业的应用定位、收费模式、申请软著、上架商店、素材版权、收集反馈、账号体系、集成支付、宣传推广、统计分析等内容。]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[面试指南之算法面试心得]]></title>
+        <id>https://indiefox.me/blog/algorithm</id>
+        <link href="https://indiefox.me/blog/algorithm"/>
+        <updated>2024-10-01T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[本文介绍如何准备算法面试，包括算法的基础知识、面试常见问题，以及面试经验总结等，凭借本文你可以轻松拿到“offer收割机”称号。]]></content>
+    </entry>
+</feed>
