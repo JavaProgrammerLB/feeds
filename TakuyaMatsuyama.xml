@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.devas.life/</id>
     <title>Takuya Matsuyama — Blog</title>
-    <updated>2026-12-02T06:37:40.563Z</updated>
+    <updated>2026-12-03T10:58:42.616Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w256h256/2023/11/logo-with-white-stroke.png</icon>
     <entry>
@@ -54,7 +54,7 @@ Over the past 2–3 months, I've been automating my bookkeeping little by</p>
             <h3 class="gh-card-title is-title">How I fixed 55 bugs in a week by making my monorepo more agent-friendly</h3>
                     <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here.
 
-This week, I restructured my app's monorepo so that my coding agents copy good patterns instead of bad ones. Along the way, about 55 bugs turned up and got fixed, and all of them were written by me,</p>
+This week, I restructured my agentic note app's monorepo so that my coding agents copy good patterns instead of bad ones. Along the way, about 55 bugs turned up and got fixed, and all of them were written</p>
             <footer class="gh-card-meta">
 <!--
              -->
