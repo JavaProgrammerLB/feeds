@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.yadongxie.com/writing</id>
     <title>Yadong Xie — Writing</title>
-    <updated>2026-12-06T17:39:15.384Z</updated>
+    <updated>2026-12-07T22:29:17.267Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.yadongxie.com/icon.svg</icon>
+    <entry>
+        <title type="html"><![CDATA[A Small Model That Plays Piano Without Stopping]]></title>
+        <id>https://www.yadongxie.com/blog/small-model-that-plays-piano-without-stopping</id>
+        <link href="https://www.yadongxie.com/blog/small-model-that-plays-piano-without-stopping"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="font-bold transition-colors" href="/blog/small-model-that-plays-piano-without-stopping">A Small Model That Plays Piano Without Stopping</a><p class="mt-0.5 text-xs sm:text-sm"><time datetime="2026-12-07" class="whitespace-nowrap tabular-nums">Dec 7, 2026</time></p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[A Tiny Diffusion Model That Draws ASCII Art]]></title>
         <id>https://www.yadongxie.com/blog/tiny-diffusion-model-that-draws-ascii-art</id>

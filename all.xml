@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://example.invalid/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-06T17:39:15.386Z</updated>
+    <updated>2026-12-07T22:29:17.268Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <entry>
         <title type="html"><![CDATA[影之刃与传承 (Yihong’s Blog)]]></title>
@@ -7801,6 +7801,13 @@ Broadcast nationally on the Today Show on NBC, CoolHunting.com, BoingBoing, Apar
         <link href="https://littlecheesecake.me/money.sense/cn/posts/property-budgeting-buy-strategy/"/>
         <updated>2025-01-30T00:00:00.000Z</updated>
         <content type="html"><![CDATA[<a href="https://littlecheesecake.me/money.sense/cn/posts/property-budgeting-buy-strategy/" class="post-list-item-link"><div class="post-list-item-overlay"></div><div class="post-list-item-content"><h3 class="post-list-item-title">换房预算和购买方式</h3><div class="post-list-item-meta">January 30, 2025</div><div class="post-list-item-tags"><span class="post-tag">金钱故事</span></div></div></a>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Small Model That Plays Piano Without Stopping (Yadong Xie — Writing)]]></title>
+        <id>https://www.yadongxie.com/blog/small-model-that-plays-piano-without-stopping</id>
+        <link href="https://www.yadongxie.com/blog/small-model-that-plays-piano-without-stopping"/>
+        <updated>2026-12-07T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="font-bold transition-colors" href="/blog/small-model-that-plays-piano-without-stopping">A Small Model That Plays Piano Without Stopping</a><p class="mt-0.5 text-xs sm:text-sm"><time datetime="2026-12-07" class="whitespace-nowrap tabular-nums">Dec 7, 2026</time></p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[A Tiny Diffusion Model That Draws ASCII Art (Yadong Xie — Writing)]]></title>
