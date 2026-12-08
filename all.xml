@@ -2,77 +2,77 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://example.invalid/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-07T22:29:17.268Z</updated>
+    <updated>2026-12-08T21:09:44.263Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <entry>
         <title type="html"><![CDATA[影之刃与传承 (Yihong’s Blog)]]></title>
         <id>https://blog.yihong0618.me/posts/issue-352/</id>
         <link href="https://blog.yihong0618.me/posts/issue-352/"/>
         <updated>2026-12-05T14:51:53.000Z</updated>
-        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-352/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-1">影之刃与传承</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-12-05T14:51:53.000Z">5 Dec, 2026</time></div><p>影之刃与传承</p>]]></content>
+        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-352/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-1">影之刃与传承</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-12-05T14:51:53.000Z">5 Dec, 2026</time></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[AI 时代我的生产力下降了 500% (Yihong’s Blog)]]></title>
         <id>https://blog.yihong0618.me/posts/issue-351/</id>
         <link href="https://blog.yihong0618.me/posts/issue-351/"/>
         <updated>2026-11-13T01:40:37.000Z</updated>
-        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-351/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-2">AI 时代我的生产力下降了 500%</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-11-13T01:40:37.000Z">13 Nov, 2026</time></div><p>AI 时代我的生产力下降了 500%</p>]]></content>
+        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-351/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-2">AI 时代我的生产力下降了 500%</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-11-13T01:40:37.000Z">13 Nov, 2026</time></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[可怜 (Yihong’s Blog)]]></title>
         <id>https://blog.yihong0618.me/posts/issue-350/</id>
         <link href="https://blog.yihong0618.me/posts/issue-350/"/>
         <updated>2026-11-11T14:20:56.000Z</updated>
-        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-350/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-3">可怜</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-11-11T14:20:56.000Z">11 Nov, 2026</time></div><p>可怜</p>]]></content>
+        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-350/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-3">可怜</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-11-11T14:20:56.000Z">11 Nov, 2026</time></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[xintao (Yihong’s Blog)]]></title>
         <id>https://blog.yihong0618.me/posts/issue-349/</id>
         <link href="https://blog.yihong0618.me/posts/issue-349/"/>
         <updated>2026-11-04T18:19:18.000Z</updated>
-        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-349/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-4">xintao</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-11-04T18:19:18.000Z">4 Nov, 2026</time></div><p>xintao</p>]]></content>
+        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-349/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-4">xintao</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-11-04T18:19:18.000Z">4 Nov, 2026</time></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[来 DOTA (Yihong’s Blog)]]></title>
         <id>https://blog.yihong0618.me/posts/issue-348/</id>
         <link href="https://blog.yihong0618.me/posts/issue-348/"/>
         <updated>2026-10-10T11:26:57.000Z</updated>
-        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-348/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-5">来 DOTA</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-10-10T11:26:57.000Z">10 Oct, 2026</time></div><p>来 DOTA</p>]]></content>
+        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-348/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-5">来 DOTA</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-10-10T11:26:57.000Z">10 Oct, 2026</time></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[新生代 VS 老欧洲 (Yihong’s Blog)]]></title>
         <id>https://blog.yihong0618.me/posts/issue-347/</id>
         <link href="https://blog.yihong0618.me/posts/issue-347/"/>
         <updated>2026-08-27T23:22:24.000Z</updated>
-        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-347/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-6">新生代 VS 老欧洲</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-08-27T23:22:24.000Z">27 Aug, 2026</time></div><p>新生代 VS 老欧洲</p>]]></content>
+        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-347/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-6">新生代 VS 老欧洲</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-08-27T23:22:24.000Z">27 Aug, 2026</time></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[来，喝一杯 (Yihong’s Blog)]]></title>
         <id>https://blog.yihong0618.me/posts/issue-346/</id>
         <link href="https://blog.yihong0618.me/posts/issue-346/"/>
         <updated>2026-09-09T14:44:08.000Z</updated>
-        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-346/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-7">来，喝一杯</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-09-09T14:44:08.000Z">9 Sep, 2026</time></div><p>来，喝一杯</p>]]></content>
+        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-346/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-7">来，喝一杯</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-09-09T14:44:08.000Z">9 Sep, 2026</time></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[八次离职 (Yihong’s Blog)]]></title>
         <id>https://blog.yihong0618.me/posts/issue-345/</id>
         <link href="https://blog.yihong0618.me/posts/issue-345/"/>
         <updated>2026-10-22T07:43:16.000Z</updated>
-        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-345/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-8">八次离职</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-10-22T07:43:16.000Z">22 Oct, 2026</time></div><p>八次离职</p>]]></content>
+        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-345/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-8">八次离职</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-10-22T07:43:16.000Z">22 Oct, 2026</time></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[12 月，姥姥，以及大模型 (Yihong’s Blog)]]></title>
         <id>https://blog.yihong0618.me/posts/issue-344/</id>
         <link href="https://blog.yihong0618.me/posts/issue-344/"/>
         <updated>2026-07-08T12:02:34.000Z</updated>
-        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-344/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-9">12 月，姥姥，以及大模型</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-07-08T12:02:34.000Z">8 Jul, 2026</time></div><p>12 月，姥姥，以及大模型</p>]]></content>
+        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-344/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-9">12 月，姥姥，以及大模型</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-07-08T12:02:34.000Z">8 Jul, 2026</time></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[不要自动化你的情感链接 (Yihong’s Blog)]]></title>
         <id>https://blog.yihong0618.me/posts/issue-343/</id>
         <link href="https://blog.yihong0618.me/posts/issue-343/"/>
         <updated>2026-11-23T06:32:28.000Z</updated>
-        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-343/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-10">不要自动化你的情感链接</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-11-23T06:32:28.000Z">23 Nov, 2026</time></div><p>不要自动化你的情感链接</p>]]></content>
+        <content type="html"><![CDATA[<a href="https://blog.yihong0618.me/posts/issue-343/" class="text-accent inline-block text-lg font-medium decoration-dashed underline-offset-4 hover:underline focus-visible:no-underline focus-visible:underline-offset-0"><h3 data-astro-transition-scope="astro-jyu37kgb-10">不要自动化你的情感链接</h3></a><div class="text-muted-foreground flex items-center gap-x-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="inline-block size-6 min-w-5.5 scale-90" viewBox="0 0 24 24"><path stroke="none" d="M0 0h24v24H0z"></path><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM16 3v4M8 3v4M4 11h16M7 14h.013M10.01 14h.005M13.01 14h.005M16.015 14h.005M13.015 17h.005M7.01 17h.005M10.01 17h.005"></path></svg><span class="text-sm">Updated:</span><time class="text-sm" datetime="2026-11-23T06:32:28.000Z">23 Nov, 2026</time></div>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[《影之刃零》拾遗 (Frost Ming — Blog)]]></title>
@@ -1016,7 +1016,7 @@ When I get absorbed in something, I tend to lose</p>
         <content type="html"><![CDATA[Designing the Tangible Interface to be published by Rosenfeld Media in late 2027!]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tangible Interfaces Design Studio (Steve Turbek — Blog)]]></title>
+        <title type="html"><![CDATA[Tangible Interface Studio (Steve Turbek — Blog)]]></title>
         <id>https://turbek.com/blog/2026/02/02/tangible-interfaces-class/</id>
         <link href="https://turbek.com/blog/2026/02/02/tangible-interfaces-class/"/>
         <updated>2026-02-02T00:00:00.000Z</updated>
@@ -1034,9 +1034,7 @@ When I get absorbed in something, I tend to lose</p>
         <id>https://turbek.com/blog/2023/01/01/bubble-calendar-press/</id>
         <link href="https://turbek.com/blog/2023/01/01/bubble-calendar-press/"/>
         <updated>2023-01-01T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[Bubble Calendar got quite a lot of press when it debuted in 2008.
-<br><br>
-Broadcast nationally on the Today Show on NBC, CoolHunting.com, BoingBoing, Apartment Therapy, Glamour Magazine, Daily Candy, PRINT Magazine, Tangible (book), AP News Wire, Daily News, Dwell Magazine, Time Out New York Holiday Gift Guide, and coverage in Germany.]]></content>
+        <content type="html"><![CDATA[Was broadcast nationally on the Today Show on NBC, CoolHunting.com, BoingBoing, Apartment Therapy, Glamour Magazine, PRINT Magazine, AP News Wire, Daily News, Dwell Magazine, etc.]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Live Edge Bench (Steve Turbek — Blog)]]></title>
@@ -1071,7 +1069,7 @@ Broadcast nationally on the Today Show on NBC, CoolHunting.com, BoingBoing, Apar
         <id>https://turbek.com/blog/2018/12/18/conference-table/</id>
         <link href="https://turbek.com/blog/2018/12/18/conference-table/"/>
         <updated>2018-12-18T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[Conferencing tables designed for the Razorfish conference rooms. With rollerblade wheel feet, they are easily reconfigured into multiple shapes. An aircraft fuel tank stopper can be opened to run laptop cables neatly through the leg.]]></content>
+        <content type="html"><![CDATA[Conferencing tables designed for the Razorfish conference rooms with aircraft fuel tank stoppers to run laptop cables neatly through the leg.]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Classic Arcade Table (Steve Turbek — Blog)]]></title>
@@ -1113,7 +1111,7 @@ Broadcast nationally on the Today Show on NBC, CoolHunting.com, BoingBoing, Apar
         <id>https://turbek.com/blog/2016/09/23/apple-tv-remote-grip/</id>
         <link href="https://turbek.com/blog/2016/09/23/apple-tv-remote-grip/"/>
         <updated>2016-09-23T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[The 2018 Apple TV remote has many design flaws, including not being obvious which way to hold it and being hard to pick up. This grip gives a clear front and back and raising it off the surface. <a href="https://turbek.com/projects/SteveTurbek_3KindsOfSimplicity.stl.zip">3D printing file</a>]]></content>
+        <content type="html"><![CDATA[A <a href="https://turbek.com/projects/SteveTurbek_3KindsOfSimplicity.stl.zip">3D printed grip</a> for the frustrating 2018 Apple TV remote.]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Unleash Your Visual Superpower! (Steve Turbek — Blog)]]></title>
@@ -1148,7 +1146,7 @@ Broadcast nationally on the Today Show on NBC, CoolHunting.com, BoingBoing, Apar
         <id>https://turbek.com/blog/2012/09/20/tractor-green-table/</id>
         <link href="https://turbek.com/blog/2012/09/20/tractor-green-table/"/>
         <updated>2012-09-20T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[A 2D metal curve repeated in three dimensions defines a form with interesting positive and negative spaces. Paint color came from a happy accident at the paint shop.]]></content>
+        <content type="html"><![CDATA[2D metal curve repeated in three dimensions defines a form with interesting positive and negative spaces. Color was a happy accident at the paint shop.]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Are Design Patterns an Anti-pattern? (Steve Turbek — Blog)]]></title>
@@ -1169,7 +1167,7 @@ Broadcast nationally on the Today Show on NBC, CoolHunting.com, BoingBoing, Apar
         <id>https://turbek.com/blog/2008/02/08/flat-pack-bench/</id>
         <link href="https://turbek.com/blog/2008/02/08/flat-pack-bench/"/>
         <updated>2008-02-08T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[Inspired by occasional large dinner parties with friends, this flat pack bench can be assembled without tools. The sitter's weight locks the wooden rods in place.]]></content>
+        <content type="html"><![CDATA[Inspired by occasional large dinner parties with friends, this flat pack bench can be assembled without tools.]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Curved Plywood Bar (Steve Turbek — Blog)]]></title>
@@ -1183,7 +1181,7 @@ Broadcast nationally on the Today Show on NBC, CoolHunting.com, BoingBoing, Apar
         <id>https://turbek.com/blog/2003/01/01/happy-feet/</id>
         <link href="https://turbek.com/blog/2003/01/01/happy-feet/"/>
         <updated>2003-01-01T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[(Shown at Art Bots 2003) Happy Feet is an installation of 5 pairs of elegant footwear. Each shoe is mechanically articulated, enabling it to tap. The shoes dance, create chorus line patterns, and interact with the audience — copying the steps of anyone who steps on the foot pads.]]></content>
+        <content type="html"><![CDATA[(Shown at Art Bots 2003) Elegant  mechanically articulated footwear that dance, create chorus line patterns, and copy the steps  on the foot pads.]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Handmade Game machine (Steve Turbek — Blog)]]></title>
@@ -1204,7 +1202,7 @@ Broadcast nationally on the Today Show on NBC, CoolHunting.com, BoingBoing, Apar
         <id>https://turbek.com/blog/1999/01/01/molded-plywood-bench/</id>
         <link href="https://turbek.com/blog/1999/01/01/molded-plywood-bench/"/>
         <updated>1999-01-01T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[Springy and strong, the plywood forms can be used for home or public seating. The single repeated element can create concave or convex curves by altering the spacing of the aluminum connectors.]]></content>
+        <content type="html"><![CDATA[Springy and strong, the single repeated element creates concave or convex curves across a room.]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Pepto Bismol Bottle (Steve Turbek — Blog)]]></title>
@@ -7841,21 +7839,21 @@ Broadcast nationally on the Today Show on NBC, CoolHunting.com, BoingBoing, Apar
         <title type="html"><![CDATA[Thriving in the AI Age: Reinventing Web Development Value (Yadong Xie — Writing)]]></title>
         <id>https://www.yadongxie.com/blog/thriving-in-the-ai-age-reinventing-web-development-value</id>
         <link href="https://www.yadongxie.com/blog/thriving-in-the-ai-age-reinventing-web-development-value"/>
-        <updated>2025-03-09T00:00:00.000Z</updated>
+        <updated>2026-12-08T21:09:41.202Z</updated>
         <content type="html"><![CDATA[<a class="font-bold transition-colors" href="/blog/thriving-in-the-ai-age-reinventing-web-development-value">Thriving in the AI Age: Reinventing Web Development Value</a><p class="mt-0.5 text-xs sm:text-sm">@D2 2025<!-- --> · <a class="font-bold transition-colors" href="thriving-in-the-ai-age-reinventing-front-end-development-value.pdf">slides</a> · <time datetime="2025-03-09" class="whitespace-nowrap tabular-nums">Mar 9, 2025</time></p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Building Applications with client-side and server-side AI (Yadong Xie — Writing)]]></title>
         <id>https://www.yadongxie.com/blog/building-applications-with-client-side-and-server-side-ai</id>
         <link href="https://www.yadongxie.com/blog/building-applications-with-client-side-and-server-side-ai"/>
-        <updated>2024-12-07T00:00:00.000Z</updated>
+        <updated>2026-12-08T21:09:41.203Z</updated>
         <content type="html"><![CDATA[<a class="font-bold transition-colors" href="/blog/building-applications-with-client-side-and-server-side-ai">Building Applications with client-side and server-side AI</a><p class="mt-0.5 text-xs sm:text-sm">@FEDAY 2024<!-- --> · <a class="font-bold transition-colors" href="build-ai-application-with-client-and-server-side-ai.pdf">slides</a> · <time datetime="2024-12-07" class="whitespace-nowrap tabular-nums">Dec 7, 2024</time></p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Building a Chrome Extension with LLMs (Yadong Xie — Writing)]]></title>
         <id>https://www.yadongxie.com/blog/building-a-chrome-extension-with-llms</id>
         <link href="https://www.yadongxie.com/blog/building-a-chrome-extension-with-llms"/>
-        <updated>2024-06-01T00:00:00.000Z</updated>
+        <updated>2026-12-08T21:09:41.204Z</updated>
         <content type="html"><![CDATA[<a class="font-bold transition-colors" href="/blog/building-a-chrome-extension-with-llms">Building a Chrome Extension with LLMs</a><p class="mt-0.5 text-xs sm:text-sm">@Google 2024 I/O Extended Hangzhou<!-- --> · <a class="font-bold transition-colors" href="build-chrome-extension-with-llm.pdf">slides</a> · <time datetime="2024-06-01" class="whitespace-nowrap tabular-nums">Jun 1, 2024</time></p>]]></content>
     </entry>
     <entry>
@@ -7869,14 +7867,14 @@ Broadcast nationally on the Today Show on NBC, CoolHunting.com, BoingBoing, Apar
         <title type="html"><![CDATA[From GUI to NUI: How LLMs Change the Way We Interact (Yadong Xie — Writing)]]></title>
         <id>https://www.yadongxie.com/blog/from-gui-to-nui</id>
         <link href="https://www.yadongxie.com/blog/from-gui-to-nui"/>
-        <updated>2023-01-11T00:00:00.000Z</updated>
+        <updated>2026-12-08T21:09:41.206Z</updated>
         <content type="html"><![CDATA[<a class="font-bold transition-colors" href="/blog/from-gui-to-nui">From GUI to NUI: How LLMs Change the Way We Interact</a><p class="mt-0.5 text-xs sm:text-sm">@Google 2023 I/O Extended Beijing<!-- --> · <a class="font-bold transition-colors" href="/from-gui-to-nui.pdf">slides</a> · <time datetime="2023-01-11" class="whitespace-nowrap tabular-nums">Jan 11, 2023</time></p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Frontend Dependency Injection for TC39 Standards (Yadong Xie — Writing)]]></title>
         <id>https://www.yadongxie.com/blog/frontend-dependency-injection-for-tc39-standards</id>
         <link href="https://www.yadongxie.com/blog/frontend-dependency-injection-for-tc39-standards"/>
-        <updated>2022-08-03T00:00:00.000Z</updated>
+        <updated>2026-12-08T21:09:41.207Z</updated>
         <content type="html"><![CDATA[<a class="font-bold transition-colors" href="/blog/frontend-dependency-injection-for-tc39-standards">Frontend Dependency Injection for TC39 Standards</a><p class="mt-0.5 text-xs sm:text-sm">@Google DevFest 2022 Hangzhou<!-- --> · <a class="font-bold transition-colors" href="frontend-dependency-injection-for-tc39-standards.pdf">slides</a> · <time datetime="2022-08-03" class="whitespace-nowrap tabular-nums">Aug 3, 2022</time></p>]]></content>
     </entry>
     <entry>

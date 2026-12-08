@@ -1,641 +1,183 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>https://www.devas.life/</id>
-    <title>Takuya Matsuyama — Blog</title>
-    <updated>2026-12-07T22:29:17.251Z</updated>
+    <id>https://idoubi.ai/zh/blog</id>
+    <title>idoubi.ai — Blog</title>
+    <updated>2026-12-08T21:09:44.247Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
-    <icon>https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w256h256/2023/11/logo-with-white-stroke.png</icon>
+    <icon>https://idoubi.ai/favicon.ico</icon>
     <entry>
-        <title type="html"><![CDATA[How I automated my bookkeeping with AI and replaced the work I outsourced to an admin assistant]]></title>
-        <id>https://www.devas.life/how-i-automated-my-bookkeeping-with-ai-and-replaced-the-work-i-outsourced-to-an-admin-assistant/</id>
-        <link href="https://www.devas.life/how-i-automated-my-bookkeeping-with-ai-and-replaced-the-work-i-outsourced-to-an-admin-assistant/"/>
-        <updated>2026-11-26T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/how-i-automated-my-bookkeeping-with-ai-and-replaced-the-work-i-outsourced-to-an-admin-assistant/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/11/tea-break-2.png 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/11/tea-break-2.png 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/11/tea-break-2.png 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/11/tea-break-2.png 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/11/tea-break-2.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/11/tea-break-2.png 2000w" sizes="640px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/11/tea-break-2.png" alt="How I automated my bookkeeping with AI and replaced the work I outsourced to an admin assistant">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Japan</p>
-            <h3 class="gh-card-title is-title">How I automated my bookkeeping with AI and replaced the work I outsourced to an admin assistant</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here. I'm an indie developer based in Japan, and I make a living by developing and selling an app called Inkdrop on my own.
-
-Over the past 2–3 months, I've been automating my bookkeeping little by</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-11-26">26 Nov 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[从 OpenClaw 到 FastClaw：如何设计优秀的多 Agent 架构]]></title>
+        <id>https://idoubi.ai/zh/blog/from-openclaw-to-fastclaw</id>
+        <link href="https://idoubi.ai/zh/blog/from-openclaw-to-fastclaw"/>
+        <updated>2026-06-22T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://cdn.shipany.ai/imgs/0015ac4d59a5dce02894535416e13ea3.png" alt="从 OpenClaw 到 FastClaw：如何设计优秀的多 Agent 架构" width="640" height="360" loading="lazy" class="aspect-video w-full object-cover object-center"><div class="flex flex-1 flex-col gap-3 p-6"><h3 class="leading-snug font-medium group-hover:underline group-hover:underline-offset-4">从 OpenClaw 到 FastClaw：如何设计优秀的多 Agent 架构</h3><div class="text-muted-foreground mt-auto flex items-center gap-2 pt-2 text-xs"><span class="inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar size-3.5" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>2026年6月22日</span><span class="flex-1"></span><span class="inline-flex items-center gap-2"><img src="/logo.png" alt="idoubi" width="20" height="20" loading="lazy" class="size-5 rounded-full object-cover">idoubi</span></div></div>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I fixed 55 bugs in a week by making my monorepo more agent-friendly]]></title>
-        <id>https://www.devas.life/how-i-fixed-55-bugs-in-a-week-by-making-my-monorepo-more-agent-friendly/</id>
-        <link href="https://www.devas.life/how-i-fixed-55-bugs-in-a-week-by-making-my-monorepo-more-agent-friendly/"/>
-        <updated>2026-11-20T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/how-i-fixed-55-bugs-in-a-week-by-making-my-monorepo-more-agent-friendly/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/11/gardener-1.png 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/11/gardener-1.png 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/11/gardener-1.png 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/11/gardener-1.png 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/11/gardener-1.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/11/gardener-1.png 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/11/gardener-1.png" alt="How I fixed 55 bugs in a week by making my monorepo more agent-friendly">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Tips</p>
-            <h3 class="gh-card-title is-title">How I fixed 55 bugs in a week by making my monorepo more agent-friendly</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here.
-
-This week, I restructured my agentic note app's monorepo so that my coding agents copy good patterns instead of bad ones. Along the way, about 55 bugs turned up and got fixed, and all of them were written</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-11-20">20 Nov 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[我的 Vibe Coding 项目]]></title>
+        <id>https://idoubi.ai/zh/blog/my-vibe-coding-projects</id>
+        <link href="https://idoubi.ai/zh/blog/my-vibe-coding-projects"/>
+        <updated>2026-04-05T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[记录我最近三个月用 Claude Code Vibe Coding 出的几个有意思的项目。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I moved 39 repos into a monorepo to boost agentic coding]]></title>
-        <id>https://www.devas.life/i-moved-my-projects-into-a-monorepo-for-better-agentic-coding/</id>
-        <link href="https://www.devas.life/i-moved-my-projects-into-a-monorepo-for-better-agentic-coding/"/>
-        <updated>2026-11-14T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/i-moved-my-projects-into-a-monorepo-for-better-agentic-coding/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png" alt="I moved 39 repos into a monorepo to boost agentic coding">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Tips</p>
-            <h3 class="gh-card-title is-title">I moved 39 repos into a monorepo to boost agentic coding</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here.
-
-I recently moved my projects into a monorepo to speed up my agentic coding.
-
-
-Rethinking how I work with agents, from repository structures
-
-I came across a post by Mitchell Hashimoto. He recently started a new company, Superlogical, which builds</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-11-14">14 Nov 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[我 Vibe Coding 一周，做了个桌面 Agent]]></title>
+        <id>https://idoubi.ai/zh/blog/vibe-coding-workany</id>
+        <link href="https://idoubi.ai/zh/blog/vibe-coding-workany"/>
+        <updated>2026-01-24T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[复盘我 Vibe Coding 一周、开发桌面 Agent 项目 WorkAny 的有趣过程。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Effective Neovim setup for agentic coding towards 2027]]></title>
-        <id>https://www.devas.life/effective-neovim-setup-for-agentic-coding-towards-2027/</id>
-        <link href="https://www.devas.life/effective-neovim-setup-for-agentic-coding-towards-2027/"/>
-        <updated>2026-11-04T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/effective-neovim-setup-for-agentic-coding-towards-2027/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg" alt="Effective Neovim setup for agentic coding towards 2027">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Tips</p>
-            <h3 class="gh-card-title is-title">Effective Neovim setup for agentic coding towards 2027</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here. In this article, I'm going to share my new Neovim setup, which I built from scratch with an AI agent.
-
-Watch the video tutorial on YouTube:
-
-My Dotfiles is here:
-
-GitHub - craftzdog/dotfiles: My personal dotfilesMy personal dotfiles.</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-11-04">04 Nov 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[2025，MCP、Agent、AI Coding]]></title>
+        <id>https://idoubi.ai/zh/blog/my-ai-2025</id>
+        <link href="https://idoubi.ai/zh/blog/my-ai-2025"/>
+        <updated>2026-01-03T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[我裸辞成为自由职业后写的第三篇年终总结，聚焦 MCP、Agent 与 AI Coding。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hackers and photographers]]></title>
-        <id>https://www.devas.life/hackers-and-photographers/</id>
-        <link href="https://www.devas.life/hackers-and-photographers/"/>
-        <updated>2026-10-03T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/hackers-and-photographers/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/10/2026-10-Hackers-and-Photographers.PNG" alt="Hackers and photographers">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Productivity</p>
-            <h3 class="gh-card-title is-title">Hackers and photographers</h3>
-                    <p class="gh-card-excerpt is-body">💡I used AI to fix my grammar mistakes and awkward phrasing.
-
-Hey, what's up? It's Takuya here.
-
-Agentic coding has become a crucial workflow these days. It has completely changed the landscape and perspective of software development, even for indie developers like me. At the same</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-10-03">03 Oct 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[我的 AI 员工会后空翻]]></title>
+        <id>https://idoubi.ai/zh/blog/ai-agents-cowork</id>
+        <link href="https://idoubi.ai/zh/blog/ai-agents-cowork"/>
+        <updated>2025-12-31T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[记录如何让多个 AI 员工掌握更多技能并互相协作，共同完成复杂工作任务。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I designed my SaaS landing page with AI tools]]></title>
-        <id>https://www.devas.life/how-i-designed-my-saas-landing-page-with-ai-tools/</id>
-        <link href="https://www.devas.life/how-i-designed-my-saas-landing-page-with-ai-tools/"/>
-        <updated>2026-09-07T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/how-i-designed-my-saas-landing-page-with-ai-tools/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/09/Screenshot-2026-09-07-at-17.43.12.png" alt="How I designed my SaaS landing page with AI tools">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Tips</p>
-            <h3 class="gh-card-title is-title">How I designed my SaaS landing page with AI tools</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here. Recently, I rebuilt the landing page for Inkdrop, which has a demo app built with the real components. It self-plays an editing session when you visit, and at the same time, you can actually edit notes in it.
-
-I</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-09-07">07 Sep 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[我招了 6 个 AI 员工一起干活]]></title>
+        <id>https://idoubi.ai/zh/blog/ai-agents-work-together</id>
+        <link href="https://idoubi.ai/zh/blog/ai-agents-work-together"/>
+        <updated>2025-12-29T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[记录我用一天时间招聘 6 个 AI 员工、走完入职流程并安排他们一起干活的全过程。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Conviction: What 1.5 years and one burnout taught me about coding with AI agents]]></title>
-        <id>https://www.devas.life/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/</id>
-        <link href="https://www.devas.life/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/"/>
-        <updated>2026-08-09T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/08/2026-08_conviction.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/08/2026-08_conviction.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/08/2026-08_conviction.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/08/2026-08_conviction.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/08/2026-08_conviction.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/08/2026-08_conviction.jpg 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/08/2026-08_conviction.jpg" alt="Conviction: What 1.5 years and one burnout taught me about coding with AI agents">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Life</p>
-            <h3 class="gh-card-title is-title">Conviction: What 1.5 years and one burnout taught me about coding with AI agents</h3>
-                    <p class="gh-card-excerpt is-body">Disclaimer: I used AI to correct my broken English
-
-
-TL;DR
-
- * What I learned through a 1.5-year journey of developing a new version of my app, including a 3-month burnout.
- * AI should always be secondary in your life. You can't go back to the past.</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-08-09">09 Aug 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[我的新书《这就是 MCP》出版了]]></title>
+        <id>https://idoubi.ai/zh/blog/my-mcp-book</id>
+        <link href="https://idoubi.ai/zh/blog/my-mcp-book"/>
+        <updated>2025-07-17T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[分享我的新书《这就是 MCP》出版并登上京东新书热卖榜日榜第一的喜讯。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[New wallpaper pack: Textures of Kyoto]]></title>
-        <id>https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/</id>
-        <link href="https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/"/>
-        <updated>2025-01-09T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/new-wallpaper-pack-textures-of-kyoto/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2025/01/L1000386.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2025/01/L1000386.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2025/01/L1000386.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2025/01/L1000386.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2025/01/L1000386.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2025/01/L1000386.jpg 2000w" sizes="80px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2025/01/L1000386.jpg" alt="New wallpaper pack: Textures of Kyoto">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">New wallpaper pack: Textures of Kyoto</h3>
-                    <p class="gh-card-excerpt is-body">I’m no exception as a Japanese person who loves Kyoto, despite its recent overtourism issues. When considering creating a wallpaper pack in Kyoto, I contemplated what aspects of the city resonate with me most. There are already tons of amazing photos showcasing iconic views, such as Sannen-zaka or</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2025-01-09">09 Jan 2025</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[AI 时代如何做独立开发]]></title>
+        <id>https://idoubi.ai/zh/blog/ai-solo-dev</id>
+        <link href="https://idoubi.ai/zh/blog/ai-solo-dev"/>
+        <updated>2025-07-03T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[整理我在 AICon 大会上《AI 时代如何做独立开发》的分享内容。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I’ve Attracted The First 500 Paid Users For My SaaS That Costs $5/mo]]></title>
-        <id>https://www.devas.life/how-ive-attracted-the-first-500-paid-users-for-my-saas-that-costs-5-mo/</id>
-        <link href="https://www.devas.life/how-ive-attracted-the-first-500-paid-users-for-my-saas-that-costs-5-mo/"/>
-        <updated>2018-10-15T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/how-ive-attracted-the-first-500-paid-users-for-my-saas-that-costs-5-mo/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2025/01/1-ik95abuupmxjodwsmewk_g-jpeg-2.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2025/01/1-ik95abuupmxjodwsmewk_g-jpeg-2.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2025/01/1-ik95abuupmxjodwsmewk_g-jpeg-2.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2025/01/1-ik95abuupmxjodwsmewk_g-jpeg-2.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2025/01/1-ik95abuupmxjodwsmewk_g-jpeg-2.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2025/01/1-ik95abuupmxjodwsmewk_g-jpeg-2.jpg 2000w" sizes="80px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2025/01/1-ik95abuupmxjodwsmewk_g-jpeg-2.jpg" alt="How I’ve Attracted The First 500 Paid Users For My SaaS That Costs $5/mo">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">How I’ve Attracted The First 500 Paid Users For My SaaS That Costs $5/mo</h3>
-                <p class="gh-card-excerpt is-body">You Don’t Have To Get Covered on Large Blogs, Why Churn Rate is Surprisingly Low, Spend a Lot of Time At User Forum, etc..</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2018-10-15">15 Oct 2018</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[MCP is all you need]]></title>
+        <id>https://idoubi.ai/zh/blog/mcp-is-all-you-need</id>
+        <link href="https://idoubi.ai/zh/blog/mcp-is-all-you-need"/>
+        <updated>2025-06-16T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[整理我在 GTLC 大会上《MCP 的发展与未来》的分享内容。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Inkdrop Roadmap vol.6: Completed 🎉 — Now preparing for the official v6 release]]></title>
-        <id>https://www.devas.life/inkdrop-roadmap-vol-6-completed/</id>
-        <link href="https://www.devas.life/inkdrop-roadmap-vol-6-completed/"/>
-        <updated>2026-07-06T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/inkdrop-roadmap-vol-6-completed/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/07/thumb.png 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/07/thumb.png 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/07/thumb.png 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/07/thumb.png 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/07/thumb.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/07/thumb.png 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/07/thumb.png" alt="Inkdrop Roadmap vol.6: Completed 🎉 — Now preparing for the official v6 release" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">Inkdrop Roadmap vol.6: Completed 🎉 — Now preparing for the official v6 release</h3>
-                    <p class="gh-card-excerpt is-body">Hi folks, it's Takuya here, the solo developer of Inkdrop.
-
-I'd like to report a status update on the Inkdrop project here. About a year and a half ago, I published the roadmap of Inkdrop vol.6. And I'm happy to announce that every</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-07-06">06 Jul 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[详解 MCP 核心架构]]></title>
+        <id>https://idoubi.ai/zh/blog/mcp-architecture</id>
+        <link href="https://idoubi.ai/zh/blog/mcp-architecture"/>
+        <updated>2025-04-13T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[详解 MCP 协议的主机—客户端—服务器核心架构。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I made a Claude Code session manager for tmux]]></title>
-        <id>https://www.devas.life/i-made-a-claude-code-session-manager-for-tmux/</id>
-        <link href="https://www.devas.life/i-made-a-claude-code-session-manager-for-tmux/"/>
-        <updated>2026-06-15T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/i-made-a-claude-code-session-manager-for-tmux/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/06/26-06-14-tmux-claude-session-manager.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/06/26-06-14-tmux-claude-session-manager.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/06/26-06-14-tmux-claude-session-manager.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/06/26-06-14-tmux-claude-session-manager.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/06/26-06-14-tmux-claude-session-manager.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/06/26-06-14-tmux-claude-session-manager.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/06/26-06-14-tmux-claude-session-manager.jpg" alt="I made a Claude Code session manager for tmux" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">I made a Claude Code session manager for tmux</h3>
-                    <p class="gh-card-excerpt is-body">Hi, it's Takuya. I'm happy to introduce a tool for managing multiple Claude Code sessions in tmux. Here is a demo video:
-
-First, let me share a bit about the journey that led me to build it. Or, you can just jump right to the repo</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-06-15">15 Jun 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[详解 MCP 连接生命周期]]></title>
+        <id>https://idoubi.ai/zh/blog/mcp-lifecycle</id>
+        <link href="https://idoubi.ai/zh/blog/mcp-lifecycle"/>
+        <updated>2025-04-12T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[详解 MCP 协议中客户端与服务器连接的初始化、操作与关闭三个生命周期阶段。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A day in the life of a Japanese indie developer]]></title>
-        <id>https://www.devas.life/a-day-in-the-life-of-a-japanese-indie-developer/</id>
-        <link href="https://www.devas.life/a-day-in-the-life-of-a-japanese-indie-developer/"/>
-        <updated>2026-05-28T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/a-day-in-the-life-of-a-japanese-indie-developer/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/05/L1002401.jpeg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/05/L1002401.jpeg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/05/L1002401.jpeg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/05/L1002401.jpeg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/05/L1002401.jpeg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/05/L1002401.jpeg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/05/L1002401.jpeg" alt="A day in the life of a Japanese indie developer" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">A day in the life of a Japanese indie developer</h3>
-                    <p class="gh-card-excerpt is-body">In the morning, I saw my daughter off to her school bus stop. I recently came across comedian Atsushi Tamura’s conversational nodding technique and thought it sounded interesting, so I immediately tried it out during some small talk with my mama-tomo (mom friend). The results were instant.
-
-The</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-05-28">28 May 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[详解 MCP 传输机制]]></title>
+        <id>https://idoubi.ai/zh/blog/mcp-transport</id>
+        <link href="https://idoubi.ai/zh/blog/mcp-transport"/>
+        <updated>2025-04-11T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[详解 MCP 客户端与服务器之间通信的传输机制及其消息编码方式。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[10 years of indie dev: How I went global from Japan (talk w/ Hiroshi) - Part 1/2]]></title>
-        <id>https://www.devas.life/10-years-of-indie-dev-how-i-went-global-from-japan-talk-w-hiroshi-part-1-2/</id>
-        <link href="https://www.devas.life/10-years-of-indie-dev-how-i-went-global-from-japan-talk-w-hiroshi-part-1-2/"/>
-        <updated>2026-05-01T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/10-years-of-indie-dev-how-i-went-global-from-japan-talk-w-hiroshi-part-1-2/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/05/2026-04-Podcast-with-Hirochi-part-1-2_2.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/05/2026-04-Podcast-with-Hirochi-part-1-2_2.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/05/2026-04-Podcast-with-Hirochi-part-1-2_2.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/05/2026-04-Podcast-with-Hirochi-part-1-2_2.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/05/2026-04-Podcast-with-Hirochi-part-1-2_2.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/05/2026-04-Podcast-with-Hirochi-part-1-2_2.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/05/2026-04-Podcast-with-Hirochi-part-1-2_2.jpg" alt="10 years of indie dev: How I went global from Japan (talk w/ Hiroshi) - Part 1/2" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">10 years of indie dev: How I went global from Japan (talk w/ Hiroshi) - Part 1/2</h3>
-                    <p class="gh-card-excerpt is-body">I joined Hiroshi's podcast episode a few weeks ago. We shared our experience and knowledge on indie dev. I'd like to cross-post our talk in English here. I also tried to create an English dub using AI. The voice cloning quality is quite impressive, so</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-05-01">01 May 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[2024，我追过的 AI 风口]]></title>
+        <id>https://idoubi.ai/zh/blog/my-ai-2024</id>
+        <link href="https://idoubi.ai/zh/blog/my-ai-2024"/>
+        <updated>2025-01-01T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[回顾我在 2024 年做过的众多项目和追过的 AI 风口。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What a Japanese cooking principle taught me about overcoming AI fatigue]]></title>
-        <id>https://www.devas.life/what-a-japanese-cooking-principle-taught-me-about-overcoming-ai-fatigue/</id>
-        <link href="https://www.devas.life/what-a-japanese-cooking-principle-taught-me-about-overcoming-ai-fatigue/"/>
-        <updated>2026-04-08T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/what-a-japanese-cooking-principle-taught-me-about-overcoming-ai-fatigue/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/04/Untitled_Artwork.png 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/04/Untitled_Artwork.png 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/04/Untitled_Artwork.png 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/04/Untitled_Artwork.png 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/04/Untitled_Artwork.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/04/Untitled_Artwork.png 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/04/Untitled_Artwork.png" alt="What a Japanese cooking principle taught me about overcoming AI fatigue" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">What a Japanese cooking principle taught me about overcoming AI fatigue</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya.
-
-I've been thinking about how to live well in this AI era as a developer, content creator, and artist. By “living well,” I mean enjoying the act of creating while maintaining good mental health.
-
-I imagine many of my</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-04-08">08 Apr 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[我用 AI 辅助编程，效率提升 x 倍]]></title>
+        <id>https://idoubi.ai/zh/blog/use-ai-coding-copilot</id>
+        <link href="https://idoubi.ai/zh/blog/use-ai-coding-copilot"/>
+        <updated>2024-12-16T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[分享我用 AI 辅助编程、大幅提升开发效率的实践经验。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to run Claude Code in a Tmux popup window with persistent sessions]]></title>
-        <id>https://www.devas.life/how-to-run-claude-code-in-a-tmux-popup-window-with-persistent-sessions/</id>
-        <link href="https://www.devas.life/how-to-run-claude-code-in-a-tmux-popup-window-with-persistent-sessions/"/>
-        <updated>2026-02-20T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/how-to-run-claude-code-in-a-tmux-popup-window-with-persistent-sessions/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/02/maxresdefault.jpeg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/02/maxresdefault.jpeg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/02/maxresdefault.jpeg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/02/maxresdefault.jpeg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/02/maxresdefault.jpeg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/02/maxresdefault.jpeg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/02/maxresdefault.jpeg" alt="How to run Claude Code in a Tmux popup window with persistent sessions" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">How to run Claude Code in a Tmux popup window with persistent sessions</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya.
-
-I've been using Claude Code in my terminal workflow. At first, I was running it at the right side of my terminal using tmux, but I found it not useful because it was too narrow to display messages and</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-02-20">20 Feb 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[我跑通了全球收付款的流程]]></title>
+        <id>https://idoubi.ai/zh/blog/get-paied-all-over-the-world</id>
+        <link href="https://idoubi.ai/zh/blog/get-paied-all-over-the-world"/>
+        <updated>2024-11-09T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[分享我做出海 SaaS 产品一年来，跑通全球收付款流程的经验。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I made my Keychron K2 HE stealthy]]></title>
-        <id>https://www.devas.life/i-made-my-keychron-k2-he-stealthy/</id>
-        <link href="https://www.devas.life/i-made-my-keychron-k2-he-stealthy/"/>
-        <updated>2026-02-06T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/i-made-my-keychron-k2-he-stealthy/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/02/DSCF2918.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/02/DSCF2918.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/02/DSCF2918.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/02/DSCF2918.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/02/DSCF2918.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/02/DSCF2918.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/02/DSCF2918.jpg" alt="I made my Keychron K2 HE stealthy" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">I made my Keychron K2 HE stealthy</h3>
-                    <p class="gh-card-excerpt is-body">Hey guys, I've got a new keyboard: Keychron K2 HE and customized it with blank black and wooden keycaps. So, I'd like to share how I did it.
-
-Here is a video:
-
-
-Unboxing
-
-The above keyboard is Keychron Q1, which I've been using for</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-02-06">06 Feb 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[我把网站迁移到 cf，省了几万块]]></title>
+        <id>https://idoubi.ai/zh/blog/migrate-to-cloudflare</id>
+        <link href="https://idoubi.ai/zh/blog/migrate-to-cloudflare"/>
+        <updated>2024-08-12T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[分享我把网站从 Vercel 迁移到 Cloudflare、每月节省几万块账单的经历。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Note-driven agentic coding workflow using Claude Code and Inkdrop]]></title>
-        <id>https://www.devas.life/note-driven-agentic-coding-workflow-using-claude-code-and-inkdrop/</id>
-        <link href="https://www.devas.life/note-driven-agentic-coding-workflow-using-claude-code-and-inkdrop/"/>
-        <updated>2026-01-29T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/note-driven-agentic-coding-workflow-using-claude-code-and-inkdrop/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/01/Note-driven-agentic-coding.png 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/01/Note-driven-agentic-coding.png 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/01/Note-driven-agentic-coding.png 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/01/Note-driven-agentic-coding.png 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/01/Note-driven-agentic-coding.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/01/Note-driven-agentic-coding.png 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/01/Note-driven-agentic-coding.png" alt="Note-driven agentic coding workflow using Claude Code and Inkdrop" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">Note-driven agentic coding workflow using Claude Code and Inkdrop</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya. I came up with another AI coding workflow that is note-driven, using Claude Code and Inkdrop. When I was using Claude Code's plan mode, I found the generated plans hard to read on the terminal because the CLI</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-01-29">29 Jan 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[我做了一个 AI 搜索引擎]]></title>
+        <id>https://idoubi.ai/zh/blog/ai-search-engine</id>
+        <link href="https://idoubi.ai/zh/blog/ai-search-engine"/>
+        <updated>2024-05-22T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[复盘我做的 AI 搜索引擎 ThinkAny 三个月内成长为月访问量 60 万全球化产品的历程。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[My 2025 indie dev journey review]]></title>
-        <id>https://www.devas.life/my-2025-indie-dev-journey-review/</id>
-        <link href="https://www.devas.life/my-2025-indie-dev-journey-review/"/>
-        <updated>2026-01-14T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/my-2025-indie-dev-journey-review/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/01/2025---year-in-review.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/01/2025---year-in-review.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/01/2025---year-in-review.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/01/2025---year-in-review.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/01/2025---year-in-review.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/01/2025---year-in-review.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/01/2025---year-in-review.jpg" alt="My 2025 indie dev journey review" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">My 2025 indie dev journey review</h3>
-                    <p class="gh-card-excerpt is-body">Hi, it’s Takuya.
-
-Happy new year! It’s already mid-January, but I want to look back at my activities in 2025. If I had to sum up last year in one word, it was the year I got the full "unlucky year (Yakudoshi / 厄年)" experience.
-In</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-01-14">14 Jan 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[我开源了一个 Sora AI 视频生成器模板，却被人拿去割韭菜]]></title>
+        <id>https://idoubi.ai/zh/blog/sora-ai-video-generator</id>
+        <link href="https://idoubi.ai/zh/blog/sora-ai-video-generator"/>
+        <updated>2024-02-23T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[讲述我开源 Sora AI 视频生成器模板后被人拿去割韭菜的故事。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Write, then walk: Why a simple notes app is sufficient]]></title>
-        <id>https://www.devas.life/why-a-linear-notes-app-is-sufficient/</id>
-        <link href="https://www.devas.life/why-a-linear-notes-app-is-sufficient/"/>
-        <updated>2025-12-25T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/why-a-linear-notes-app-is-sufficient/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2025/12/why-simple-notes-app-is-enough.jpg" alt="Write, then walk: Why a simple notes app is sufficient" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">Write, then walk: Why a simple notes app is sufficient</h3>
-                    <p class="gh-card-excerpt is-body">Hi, it's Takuya. I want to share my thoughts and methodology on how to generate new ideas from your notes and memos.
-
-I'm the author of Inkdrop, a Markdown note-taking app mainly designed for software developers with a core focus on simplicity. I might be</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2025-12-25">25 Dec 2025</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[我写了一个 AI 红包封面生成器]]></title>
+        <id>https://idoubi.ai/zh/blog/ai-cover-generator</id>
+        <link href="https://idoubi.ai/zh/blog/ai-cover-generator"/>
+        <updated>2024-01-30T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[分享我从零到一开发一个 AI 红包封面生成器的过程与思考。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Don’t be a scary old guy: My 40s survival strategy with charm]]></title>
-        <id>https://www.devas.life/dont-be-a-scary-old-guy-my-40s-survival-strategy-with-charm/</id>
-        <link href="https://www.devas.life/dont-be-a-scary-old-guy-my-40s-survival-strategy-with-charm/"/>
-        <updated>2025-11-27T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/dont-be-a-scary-old-guy-my-40s-survival-strategy-with-charm/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2025/11/Charm_Is_Important.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2025/11/Charm_Is_Important.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2025/11/Charm_Is_Important.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2025/11/Charm_Is_Important.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2025/11/Charm_Is_Important.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2025/11/Charm_Is_Important.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2025/11/Charm_Is_Important.jpg" alt="Don’t be a scary old guy: My 40s survival strategy with charm" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">Don’t be a scary old guy: My 40s survival strategy with charm</h3>
-                    <p class="gh-card-excerpt is-body">Hi, it’s&nbsp;Takuya.
-Last week I had my birthday and turned 41 (November 19th).
-
-When I was younger, I could never really picture what life in my 40s would look like. It’s this vague age where you don’t have a clear image of how you’re supposed</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2025-11-27">27 Nov 2025</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[2024，我想开一门 AI 应用全栈开发课]]></title>
+        <id>https://idoubi.ai/zh/blog/my-ai-course-in-2024</id>
+        <link href="https://idoubi.ai/zh/blog/my-ai-course-in-2024"/>
+        <updated>2024-01-09T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[分享我尝试知识付费、计划开设一门 AI 应用全栈开发课程的想法。]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[My plan to avoid hyperfocus and keep a healthy work pace (as a dad of two)]]></title>
-        <id>https://www.devas.life/my-plan-to-avoid-hyperfocus-and-keep-a-healthy-work-pace-as-a-dad-of-two/</id>
-        <link href="https://www.devas.life/my-plan-to-avoid-hyperfocus-and-keep-a-healthy-work-pace-as-a-dad-of-two/"/>
-        <updated>2025-11-08T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/my-plan-to-avoid-hyperfocus-and-keep-a-healthy-work-pace-as-a-dad-of-two/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2025/11/Work_At_Healthy_Pace.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2025/11/Work_At_Healthy_Pace.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2025/11/Work_At_Healthy_Pace.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2025/11/Work_At_Healthy_Pace.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2025/11/Work_At_Healthy_Pace.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2025/11/Work_At_Healthy_Pace.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2025/11/Work_At_Healthy_Pace.jpg" alt="My plan to avoid hyperfocus and keep a healthy work pace (as a dad of two)" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">My plan to avoid hyperfocus and keep a healthy work pace (as a dad of two)</h3>
-                    <p class="gh-card-excerpt is-body">Hi, it's Takuya here.
-As I wrote in my previous post, I recently pushed myself too hard with my indie SaaS dev work and ended up burning out.
-One of the main reasons was my tendency to hyperfocus.
-When I get absorbed in something, I tend to lose</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2025-11-08">08 Nov 2025</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
+        <title type="html"><![CDATA[2023，我做过的 AI 项目]]></title>
+        <id>https://idoubi.ai/zh/blog/my-ai-projects-in-2023</id>
+        <link href="https://idoubi.ai/zh/blog/my-ai-projects-in-2023"/>
+        <updated>2024-01-04T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[总结我在 2023 这一 AI 大爆发之年做过的几个 AI 项目与经验。]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[我写了一款 AI-Native 产品]]></title>
+        <id>https://idoubi.ai/zh/blog/an-ai-native-product</id>
+        <link href="https://idoubi.ai/zh/blog/an-ai-native-product"/>
+        <updated>2023-12-20T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[介绍知了 zKnown：一款以 AI-Native 方式构建、专注信息降噪与阅读提效的个人知识助手。]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[1024，我从腾讯裸辞了]]></title>
+        <id>https://idoubi.ai/zh/blog/I-quit-from-tencent</id>
+        <link href="https://idoubi.ai/zh/blog/I-quit-from-tencent"/>
+        <updated>2023-11-24T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[讲述我从腾讯裸辞、开始自由职业一个月以来的经历与心路。]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[出海第一周，我的 GPTs 导航站🔥了]]></title>
+        <id>https://idoubi.ai/zh/blog/my-gpts-works-project</id>
+        <link href="https://idoubi.ai/zh/blog/my-gpts-works-project"/>
+        <updated>2023-11-19T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[记录我做 GPTs 导航站出海第一周就爆火的经历。]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[创建一个可调用第三方 API 的 gpts 应用]]></title>
+        <id>https://idoubi.ai/zh/blog/how-to-create-gpts</id>
+        <link href="https://idoubi.ai/zh/blog/how-to-create-gpts"/>
+        <updated>2023-11-10T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[介绍 gpts，并演示如何创建一个能通过 Actions 调用第三方 API 的 gpts 应用。]]></content>
     </entry>
 </feed>
