@@ -12,8 +12,7 @@ onFail = "error"
 [limboy]
 # /posts is the short-post timeline after the Astro redesign.
 # Long-form posts are the /articles cards: <a href="/articles/..."> around an <h2>.
-# The visible time is relative ("3 天前"). scripts/fix-limboy-dates.mjs
-# fills <updated> from the Astro island `created` value.
+# The visible time is relative ("3 天前"), so scotty stamps generation time.
 title = "limboy blog"
 url = "https://limboy.me/articles"
 entrySelector = "a[href^='/articles/']:has(h2)"
