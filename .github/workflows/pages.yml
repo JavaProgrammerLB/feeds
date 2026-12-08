@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  pull_request:
   schedule:
     # * is a special character in YAML so you have to quote this string
     # Run every day at 17:00 (Shanghai Time, GMT+8) only:
@@ -18,24 +19,47 @@ env:
   CI: true
 
 jobs:
+  test:
+    # Prove the limboy selectors before merge. Publishing stays on the
+    # publish-feeds job, which does not run for pull requests.
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+    - uses: actions/checkout@v4
+    - run: node --test scripts/*.test.mjs
+    - run: node scripts/check-limboy-articles.mjs
+    - run: npx playwright install --with-deps firefox
+    - run: node scripts/prove-limboy-feed.mjs
+
   publish-feeds:
+    # Pull requests only run the test job. Publishing stays on main,
+    # the daily schedule, and manual dispatch.
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
     - uses: actions/checkout@v4
+    - run: node --test scripts/*.test.mjs
     - run: npx playwright install --with-deps firefox
     # GitHub Actions unfortunately does not support retries;
     # this is a cumbersome method of retrying twice in case of errors:
     - run: npx feed-me-up-scotty || npx feed-me-up-scotty || npx feed-me-up-scotty
       env:
-        # Prevent feed-me-up-scotty from inferring a site root URL.
-        # The tool uses CI_PAGES_URL first (if present), otherwise it derives a GitHub Pages URL from GITHUB_REPOSITORY.
-        # By pointing CI_PAGES_URL to a non-existent domain, it cannot fetch old <feedId>.json and therefore
-        # it will not preserve previously-published entry dates (so edited post dates can be reflected).
+        # Do not let scotty download the previously published JSON.
+        # reconcileDates() keeps old entry dates when that file exists.
+        # example.invalid makes every successful scrape publish the dates
+        # parsed from the page (limboy's relative times are then replaced
+        # by scripts/fix-limboy-dates.mjs from the live `created` field).
+        # onFail must stay "error": with this URL, onFail=stale returns
+        # null, and scotty 1.10.0 writes the remaining feeds one slot left.
         CI_PAGES_URL: "https://example.invalid/"
     # Talk rows on yadongxie's writing list mix metadata into the date <p>, so
     # feed-me-up-scotty falls back to "now". Re-extract MMM d, yyyy from content.
     - run: node scripts/fix-yadongxie-dates.mjs
+    - run: node scripts/fix-limboy-dates.mjs
+    # Missing, empty, or swapped files must not reach git rm / gh-pages.
+    - run: node scripts/verify-feed-alignment.mjs
     - name: Deploy to GitHub Pages
       run: |
         git config user.name $GITHUB_ACTOR

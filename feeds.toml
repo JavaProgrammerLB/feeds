@@ -1,14 +1,28 @@
 [default]
-onFail = "stale"
+# Fail the run instead of publishing a shorter list.
+# scotty 1.10.0 drops a null feed, then writes feedsData[i] under
+# feedConfigs[i].id, so one failure shifts every later file.
+# onFail=stale returns null when the previous JSON cannot be loaded.
+# CI sets CI_PAGES_URL=https://example.invalid/ on purpose, so dates are
+# parsed again from the page; that URL also makes the stale lookup fail.
+# "error" aborts before any file is written. The workflow still retries,
+# and a failed job does not deploy.
+onFail = "error"
 
 [limboy]
+# /posts is the short-post timeline after the Astro redesign.
+# Long-form posts are the /articles cards: <a href="/articles/..."> around an <h2>.
+# The visible time is relative ("3 天前"). scripts/fix-limboy-dates.mjs
+# fills <updated> from the Astro island `created` value.
 title = "limboy blog"
-url = "https://limboy.me/posts"
-entrySelector = ".article-list .article-item[data-type='post']"
-titleSelector = "span.line-clamp-1"
+url = "https://limboy.me/articles"
+entrySelector = "a[href^='/articles/']:has(h2)"
+titleSelector = "h2"
 linkSelector = "*"
-dateSelector = "time"
-dateFormat = "yyyy-MM-dd"
+contentSelector = "p"
+# The list is in the first HTML payload. Don't wait for images or islands.
+waitUntil = "domcontentloaded"
+waitForSelector = "a[href^='/articles/'] h2"
 
 [yihong]
 # Site redesigned: homepage now lists Recent Posts as <li> cards (old article.post gone).

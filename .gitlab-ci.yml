@@ -2,9 +2,13 @@ pages:
   stage: deploy
   image: mcr.microsoft.com/playwright:v1.52.0-noble
   script:
+  - node --test scripts/*.test.mjs
   - npx playwright install-deps
   - npx playwright install firefox
   - npx feed-me-up-scotty
+  - node scripts/fix-yadongxie-dates.mjs
+  - node scripts/fix-limboy-dates.mjs
+  - node scripts/verify-feed-alignment.mjs
   artifacts:
     paths:
     - public
