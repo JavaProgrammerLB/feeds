@@ -2,9 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.devas.life/</id>
     <title>Takuya Matsuyama — Blog</title>
-    <updated>2026-12-11T02:18:50.945Z</updated>
+    <updated>2026-12-12T02:08:31.632Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w256h256/2023/11/logo-with-white-stroke.png</icon>
+    <entry>
+        <title type="html"><![CDATA[How I auto-generate narrated feature videos for my app with Remotion and Claude Code]]></title>
+        <id>https://www.devas.life/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/</id>
+        <link href="https://www.devas.life/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="gh-card-link" href="/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/">
+            <figure class="gh-card-image">
+                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/12/inu-san-narrator.png 160w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/12/inu-san-narrator.png 320w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/12/inu-san-narrator.png 600w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/12/inu-san-narrator.png 960w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/12/inu-san-narrator.png 1200w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/inu-san-narrator.png 2000w" sizes="640px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/inu-san-narrator.png" alt="Inu-san, the dog mascot, narrating into a studio microphone next to an app window with a play button, while a small robot holds a clapperboard">
+            </figure>
+        <div class="gh-card-wrapper">
+                <p class="gh-card-tag">Tips</p>
+            <h3 class="gh-card-title is-title">How I auto-generate narrated feature videos for my app with Remotion and Claude Code</h3>
+                    <p class="gh-card-excerpt is-body">Automate everything except your taste! Hi, it's Takuya here.
+
+As a solo developer, I sometimes film a video about a new version of my app called Inkdrop, where I explain the new features, improvements and bug fixes. Recently I started generating these videos, and the ones for my</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Takuya Matsuyama</span>
+                    <time class="gh-card-date" datetime="2026-12-11">11 Dec 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </a>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How I automated my bookkeeping with AI and replaced the work I outsourced to an admin assistant]]></title>
         <id>https://www.devas.life/how-i-automated-my-bookkeeping-with-ai-and-replaced-the-work-i-outsourced-to-an-admin-assistant/</id>
@@ -17,7 +47,7 @@
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/11/tea-break-2.png 600w,
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/11/tea-break-2.png 960w,
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/11/tea-break-2.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/11/tea-break-2.png 2000w" sizes="640px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/11/tea-break-2.png" alt="How I automated my bookkeeping with AI and replaced the work I outsourced to an admin assistant">
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/11/tea-break-2.png 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/11/tea-break-2.png" alt="How I automated my bookkeeping with AI and replaced the work I outsourced to an admin assistant">
             </figure>
         <div class="gh-card-wrapper">
                 <p class="gh-card-tag">Japan</p>
@@ -197,40 +227,6 @@ I</p>
     </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Conviction: What 1.5 years and one burnout taught me about coding with AI agents]]></title>
-        <id>https://www.devas.life/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/</id>
-        <link href="https://www.devas.life/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/"/>
-        <updated>2026-08-09T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/08/2026-08_conviction.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/08/2026-08_conviction.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/08/2026-08_conviction.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/08/2026-08_conviction.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/08/2026-08_conviction.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/08/2026-08_conviction.jpg 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/08/2026-08_conviction.jpg" alt="Conviction: What 1.5 years and one burnout taught me about coding with AI agents">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Life</p>
-            <h3 class="gh-card-title is-title">Conviction: What 1.5 years and one burnout taught me about coding with AI agents</h3>
-                    <p class="gh-card-excerpt is-body">Disclaimer: I used AI to correct my broken English
-
-
-TL;DR
-
- * What I learned through a 1.5-year journey of developing a new version of my app, including a 3-month burnout.
- * AI should always be secondary in your life. You can't go back to the past.</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-08-09">09 Aug 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[New wallpaper pack: Textures of Kyoto]]></title>
         <id>https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/</id>
         <link href="https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/"/>
@@ -279,6 +275,39 @@ TL;DR
              -->
                     <span class="gh-card-author">By Takuya Matsuyama</span>
                     <time class="gh-card-date" datetime="2018-10-15">15 Oct 2018</time>
+                <!--
+         --></footer>
+        </div>
+    </a>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Conviction: What 1.5 years and one burnout taught me about coding with AI agents]]></title>
+        <id>https://www.devas.life/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/</id>
+        <link href="https://www.devas.life/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/"/>
+        <updated>2026-08-09T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="gh-card-link" href="/conviction-what-1-5-years-and-one-burnout-taught-me-about-coding-with-ai-agents/">
+            <figure class="gh-card-image">
+                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/08/2026-08_conviction.jpg 160w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/08/2026-08_conviction.jpg 320w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/08/2026-08_conviction.jpg 600w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/08/2026-08_conviction.jpg 960w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/08/2026-08_conviction.jpg 1200w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/08/2026-08_conviction.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/08/2026-08_conviction.jpg" alt="Conviction: What 1.5 years and one burnout taught me about coding with AI agents" loading="lazy">
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">Conviction: What 1.5 years and one burnout taught me about coding with AI agents</h3>
+                    <p class="gh-card-excerpt is-body">Disclaimer: I used AI to correct my broken English
+
+
+TL;DR
+
+ * What I learned through a 1.5-year journey of developing a new version of my app, including a 3-month burnout.
+ * AI should always be secondary in your life. You can't go back to the past.</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Takuya Matsuyama</span>
+                    <time class="gh-card-date" datetime="2026-08-09">09 Aug 2026</time>
                 <!--
          --></footer>
         </div>
@@ -603,36 +632,6 @@ When I was younger, I could never really picture what life in my 40s would look 
              -->
                     <span class="gh-card-author">By Takuya Matsuyama</span>
                     <time class="gh-card-date" datetime="2025-11-27">27 Nov 2025</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My plan to avoid hyperfocus and keep a healthy work pace (as a dad of two)]]></title>
-        <id>https://www.devas.life/my-plan-to-avoid-hyperfocus-and-keep-a-healthy-work-pace-as-a-dad-of-two/</id>
-        <link href="https://www.devas.life/my-plan-to-avoid-hyperfocus-and-keep-a-healthy-work-pace-as-a-dad-of-two/"/>
-        <updated>2025-11-08T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/my-plan-to-avoid-hyperfocus-and-keep-a-healthy-work-pace-as-a-dad-of-two/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2025/11/Work_At_Healthy_Pace.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2025/11/Work_At_Healthy_Pace.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2025/11/Work_At_Healthy_Pace.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2025/11/Work_At_Healthy_Pace.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2025/11/Work_At_Healthy_Pace.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2025/11/Work_At_Healthy_Pace.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2025/11/Work_At_Healthy_Pace.jpg" alt="My plan to avoid hyperfocus and keep a healthy work pace (as a dad of two)" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">My plan to avoid hyperfocus and keep a healthy work pace (as a dad of two)</h3>
-                    <p class="gh-card-excerpt is-body">Hi, it's Takuya here.
-As I wrote in my previous post, I recently pushed myself too hard with my indie SaaS dev work and ended up burning out.
-One of the main reasons was my tendency to hyperfocus.
-When I get absorbed in something, I tend to lose</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2025-11-08">08 Nov 2025</time>
                 <!--
          --></footer>
         </div>
