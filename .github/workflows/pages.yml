@@ -36,6 +36,11 @@ jobs:
     # Talk rows on yadongxie's writing list mix metadata into the date <p>, so
     # feed-me-up-scotty falls back to "now". Re-extract MMM d, yyyy from content.
     - run: node scripts/fix-yadongxie-dates.mjs
+    # Yihong's list <time datetime> is the GitHub issue Updated time. Scotty
+    # writes that only as Atom <updated>. Replace it with each post page's
+    # article:published_time. This step only rewrites yihong links, including
+    # those copied into all.xml.
+    - run: node scripts/fix-yihong-dates.mjs
     - name: Deploy to GitHub Pages
       run: |
         git config user.name $GITHUB_ACTOR
