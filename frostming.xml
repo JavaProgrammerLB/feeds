@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://frostming.com/</id>
     <title>Frost Ming — Blog</title>
-    <updated>2026-12-15T06:06:44.870Z</updated>
+    <updated>2026-12-16T04:06:25.908Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://frostming.com/avatar.png</icon>
+    <entry>
+        <title type="html"><![CDATA[友情维护]]></title>
+        <id>https://frostming.com/posts/2026/friendship</id>
+        <link href="https://frostming.com/posts/2026/friendship"/>
+        <updated>2026-12-15T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<div class="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs tracking-wide text-neutral-6"> <time datetime="2026-12-15T00:00:00.000Z"> Dec 15, '26 </time>  <span aria-hidden="true">·</span> <div class="flex flex-wrap gap-1.5"> <a href="/tags/感悟" class="inline-block border border-border font-mono tracking-wider text-neutral-7 transition-colors hover:border-neutral-10 hover:bg-neutral-10 hover:text-paper px-1.5 py-0.5 text-[10px]">感悟</a> </div>  </div> <a href="/posts/2026/friendship" class="font-serif text-2xl font-semibold tracking-tight text-neutral-10 transition-colors hover:text-accent"> 友情维护 </a>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[《影之刃零》拾遗]]></title>
         <id>https://frostming.com/posts/2026/blade-zero</id>
@@ -39,12 +46,5 @@
         <link href="https://frostming.com/posts/2026/why-rewrite-bub"/>
         <updated>2026-04-07T00:00:00.000Z</updated>
         <content type="html"><![CDATA[<div class="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs tracking-wide text-neutral-6"> <time datetime="2026-04-07T00:00:00.000Z"> Apr 7, '26 </time>  <span aria-hidden="true">·</span> <div class="flex flex-wrap gap-1.5"> <a href="/tags/AI" class="inline-block border border-border font-mono tracking-wider text-neutral-7 transition-colors hover:border-neutral-10 hover:bg-neutral-10 hover:text-paper px-1.5 py-0.5 text-[10px]">AI</a><a href="/tags/Python" class="inline-block border border-border font-mono tracking-wider text-neutral-7 transition-colors hover:border-neutral-10 hover:bg-neutral-10 hover:text-paper px-1.5 py-0.5 text-[10px]">Python</a> </div>  </div> <a href="/posts/2026/why-rewrite-bub" class="font-serif text-2xl font-semibold tracking-tight text-neutral-10 transition-colors hover:text-accent"> 我们为什么要重写 bub? </a>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[创造一只龙虾，需要些什么?]]></title>
-        <id>https://frostming.com/posts/2026/create-a-claw</id>
-        <link href="https://frostming.com/posts/2026/create-a-claw"/>
-        <updated>2026-02-12T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<div class="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs tracking-wide text-neutral-6"> <time datetime="2026-02-12T00:00:00.000Z"> Feb 12, '26 </time>  <span aria-hidden="true">·</span> <div class="flex flex-wrap gap-1.5"> <a href="/tags/AI" class="inline-block border border-border font-mono tracking-wider text-neutral-7 transition-colors hover:border-neutral-10 hover:bg-neutral-10 hover:text-paper px-1.5 py-0.5 text-[10px]">AI</a> </div>  </div> <a href="/posts/2026/create-a-claw" class="font-serif text-2xl font-semibold tracking-tight text-neutral-10 transition-colors hover:text-accent"> 创造一只龙虾，需要些什么? </a>]]></content>
     </entry>
 </feed>
