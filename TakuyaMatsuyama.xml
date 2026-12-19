@@ -2,9 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.devas.life/</id>
     <title>Takuya Matsuyama — Blog</title>
-    <updated>2026-12-18T15:35:39.815Z</updated>
+    <updated>2026-12-19T14:52:43.576Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w256h256/2023/11/logo-with-white-stroke.png</icon>
+    <entry>
+        <title type="html"><![CDATA[Want to learn programming in the AI era? Then crash your apps a lot]]></title>
+        <id>https://www.devas.life/before-ai-i-learned-programming-by-crashing-my-apps-over-and-over/</id>
+        <link href="https://www.devas.life/before-ai-i-learned-programming-by-crashing-my-apps-over-and-over/"/>
+        <updated>2026-12-19T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="gh-card-link" href="/before-ai-i-learned-programming-by-crashing-my-apps-over-and-over/">
+            <figure class="gh-card-image">
+                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/12/my-room-and-pc.jpg 160w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/12/my-room-and-pc.jpg 320w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/12/my-room-and-pc.jpg 600w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/12/my-room-and-pc.jpg 960w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/12/my-room-and-pc.jpg 1200w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/my-room-and-pc.jpg 2000w" sizes="640px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/my-room-and-pc.jpg" alt="Want to learn programming in the AI era? Then crash your apps a lot">
+            </figure>
+        <div class="gh-card-wrapper">
+                <p class="gh-card-tag">Productivity</p>
+            <h3 class="gh-card-title is-title">Want to learn programming in the AI era? Then crash your apps a lot</h3>
+                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here. I'm the solo developer of Inkdrop, a note-taking app for people who develop with AI.
+
+Now that you can just ask AI for code, it has become hard for beginners to find a reason to learn programming.</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Takuya Matsuyama</span>
+                    <time class="gh-card-date" datetime="2026-12-19">19 Dec 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </a>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How I auto-generate narrated feature videos for my app with Remotion and Claude Code]]></title>
         <id>https://www.devas.life/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/</id>
@@ -17,7 +47,7 @@
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/12/inu-san-narrator.png 600w,
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/12/inu-san-narrator.png 960w,
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/12/inu-san-narrator.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/inu-san-narrator.png 2000w" sizes="640px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/inu-san-narrator.png" alt="Inu-san, the dog mascot, narrating into a studio microphone next to an app window with a play button, while a small robot holds a clapperboard">
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/inu-san-narrator.png 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/inu-san-narrator.png" alt="Inu-san, the dog mascot, narrating into a studio microphone next to an app window with a play button, while a small robot holds a clapperboard">
             </figure>
         <div class="gh-card-wrapper">
                 <p class="gh-card-tag">Tips</p>
@@ -197,36 +227,6 @@ Agentic coding has become a crucial workflow these days. It has completely chang
     </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I designed my SaaS landing page with AI tools]]></title>
-        <id>https://www.devas.life/how-i-designed-my-saas-landing-page-with-ai-tools/</id>
-        <link href="https://www.devas.life/how-i-designed-my-saas-landing-page-with-ai-tools/"/>
-        <updated>2026-09-07T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/how-i-designed-my-saas-landing-page-with-ai-tools/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/09/Screenshot-2026-09-07-at-17.43.12.png" alt="How I designed my SaaS landing page with AI tools">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Tips</p>
-            <h3 class="gh-card-title is-title">How I designed my SaaS landing page with AI tools</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here. Recently, I rebuilt the landing page for Inkdrop, which has a demo app built with the real components. It self-plays an editing session when you visit, and at the same time, you can actually edit notes in it.
-
-I</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-09-07">07 Sep 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[New wallpaper pack: Textures of Kyoto]]></title>
         <id>https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/</id>
         <link href="https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/"/>
@@ -275,6 +275,35 @@ I</p>
              -->
                     <span class="gh-card-author">By Takuya Matsuyama</span>
                     <time class="gh-card-date" datetime="2018-10-15">15 Oct 2018</time>
+                <!--
+         --></footer>
+        </div>
+    </a>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How I designed my SaaS landing page with AI tools]]></title>
+        <id>https://www.devas.life/how-i-designed-my-saas-landing-page-with-ai-tools/</id>
+        <link href="https://www.devas.life/how-i-designed-my-saas-landing-page-with-ai-tools/"/>
+        <updated>2026-09-07T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="gh-card-link" href="/how-i-designed-my-saas-landing-page-with-ai-tools/">
+            <figure class="gh-card-image">
+                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 160w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 320w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 600w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 960w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 1200w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/09/Screenshot-2026-09-07-at-17.43.12.png 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/09/Screenshot-2026-09-07-at-17.43.12.png" alt="How I designed my SaaS landing page with AI tools" loading="lazy">
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">How I designed my SaaS landing page with AI tools</h3>
+                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here. Recently, I rebuilt the landing page for Inkdrop, which has a demo app built with the real components. It self-plays an editing session when you visit, and at the same time, you can actually edit notes in it.
+
+I</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Takuya Matsuyama</span>
+                    <time class="gh-card-date" datetime="2026-09-07">07 Sep 2026</time>
                 <!--
          --></footer>
         </div>
@@ -602,36 +631,6 @@ I'm the author of Inkdrop, a Markdown note-taking app mainly designed for softwa
              -->
                     <span class="gh-card-author">By Takuya Matsuyama</span>
                     <time class="gh-card-date" datetime="2025-12-25">25 Dec 2025</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Don’t be a scary old guy: My 40s survival strategy with charm]]></title>
-        <id>https://www.devas.life/dont-be-a-scary-old-guy-my-40s-survival-strategy-with-charm/</id>
-        <link href="https://www.devas.life/dont-be-a-scary-old-guy-my-40s-survival-strategy-with-charm/"/>
-        <updated>2025-11-27T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/dont-be-a-scary-old-guy-my-40s-survival-strategy-with-charm/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2025/11/Charm_Is_Important.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2025/11/Charm_Is_Important.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2025/11/Charm_Is_Important.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2025/11/Charm_Is_Important.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2025/11/Charm_Is_Important.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2025/11/Charm_Is_Important.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2025/11/Charm_Is_Important.jpg" alt="Don’t be a scary old guy: My 40s survival strategy with charm" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">Don’t be a scary old guy: My 40s survival strategy with charm</h3>
-                    <p class="gh-card-excerpt is-body">Hi, it’s&nbsp;Takuya.
-Last week I had my birthday and turned 41 (November 19th).
-
-When I was younger, I could never really picture what life in my 40s would look like. It’s this vague age where you don’t have a clear image of how you’re supposed</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2025-11-27">27 Nov 2025</time>
                 <!--
          --></footer>
         </div>
