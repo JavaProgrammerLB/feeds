@@ -2,9 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.devas.life/</id>
     <title>Takuya Matsuyama — Blog</title>
-    <updated>2026-12-24T16:08:20.305Z</updated>
+    <updated>2026-12-25T16:14:08.643Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w256h256/2023/11/logo-with-white-stroke.png</icon>
+    <entry>
+        <title type="html"><![CDATA[Why you should try new tech before you understand it]]></title>
+        <id>https://www.devas.life/try-new-tech-before-you-understand-it/</id>
+        <link href="https://www.devas.life/try-new-tech-before-you-understand-it/"/>
+        <updated>2026-12-26T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="gh-card-link" href="/try-new-tech-before-you-understand-it/">
+            <figure class="gh-card-image">
+                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/12/cover-1.png 160w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/12/cover-1.png 320w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/12/cover-1.png 600w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/12/cover-1.png 960w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/12/cover-1.png 1200w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/cover-1.png 2000w" sizes="640px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/cover-1.png" alt="Why you should try new tech before you understand it">
+            </figure>
+        <div class="gh-card-wrapper">
+                <p class="gh-card-tag">Productivity</p>
+            <h3 class="gh-card-title is-title">Why you should try new tech before you understand it</h3>
+                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here. I'm the solo developer of Inkdrop, a note-taking app for people who build with AI.
+
+Working alone, I keep running into technologies I don't know. Recently, it was how billing works on mobile, and code</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Takuya Matsuyama</span>
+                    <time class="gh-card-date" datetime="2026-12-26">26 Dec 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </a>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Want to learn programming in the AI era? Then crash your apps a lot]]></title>
         <id>https://www.devas.life/before-ai-i-learned-programming-by-crashing-my-apps-over-and-over/</id>
@@ -17,7 +47,7 @@
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/12/my-room-and-pc.jpg 600w,
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/12/my-room-and-pc.jpg 960w,
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/12/my-room-and-pc.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/my-room-and-pc.jpg 2000w" sizes="640px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/my-room-and-pc.jpg" alt="Want to learn programming in the AI era? Then crash your apps a lot">
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/my-room-and-pc.jpg 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/my-room-and-pc.jpg" alt="Want to learn programming in the AI era? Then crash your apps a lot">
             </figure>
         <div class="gh-card-wrapper">
                 <p class="gh-card-tag">Productivity</p>
@@ -195,38 +225,6 @@ GitHub - craftzdog/dotfiles: My personal dotfilesMy personal dotfiles.</p>
     </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hackers and photographers]]></title>
-        <id>https://www.devas.life/hackers-and-photographers/</id>
-        <link href="https://www.devas.life/hackers-and-photographers/"/>
-        <updated>2026-10-03T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/hackers-and-photographers/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/10/2026-10-Hackers-and-Photographers.PNG" alt="Hackers and photographers">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Productivity</p>
-            <h3 class="gh-card-title is-title">Hackers and photographers</h3>
-                    <p class="gh-card-excerpt is-body">💡I used AI to fix my grammar mistakes and awkward phrasing.
-
-Hey, what's up? It's Takuya here.
-
-Agentic coding has become a crucial workflow these days. It has completely changed the landscape and perspective of software development, even for indie developers like me. At the same</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-10-03">03 Oct 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[New wallpaper pack: Textures of Kyoto]]></title>
         <id>https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/</id>
         <link href="https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/"/>
@@ -275,6 +273,37 @@ Agentic coding has become a crucial workflow these days. It has completely chang
              -->
                     <span class="gh-card-author">By Takuya Matsuyama</span>
                     <time class="gh-card-date" datetime="2018-10-15">15 Oct 2018</time>
+                <!--
+         --></footer>
+        </div>
+    </a>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hackers and photographers]]></title>
+        <id>https://www.devas.life/hackers-and-photographers/</id>
+        <link href="https://www.devas.life/hackers-and-photographers/"/>
+        <updated>2026-10-03T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="gh-card-link" href="/hackers-and-photographers/">
+            <figure class="gh-card-image">
+                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 160w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 320w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 600w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 960w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 1200w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/10/2026-10-Hackers-and-Photographers.PNG 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/10/2026-10-Hackers-and-Photographers.PNG" alt="Hackers and photographers" loading="lazy">
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">Hackers and photographers</h3>
+                    <p class="gh-card-excerpt is-body">💡I used AI to fix my grammar mistakes and awkward phrasing.
+
+Hey, what's up? It's Takuya here.
+
+Agentic coding has become a crucial workflow these days. It has completely changed the landscape and perspective of software development, even for indie developers like me. At the same</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Takuya Matsuyama</span>
+                    <time class="gh-card-date" datetime="2026-10-03">03 Oct 2026</time>
                 <!--
          --></footer>
         </div>
@@ -602,35 +631,6 @@ In</p>
              -->
                     <span class="gh-card-author">By Takuya Matsuyama</span>
                     <time class="gh-card-date" datetime="2026-01-14">14 Jan 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Write, then walk: Why a simple notes app is sufficient]]></title>
-        <id>https://www.devas.life/why-a-linear-notes-app-is-sufficient/</id>
-        <link href="https://www.devas.life/why-a-linear-notes-app-is-sufficient/"/>
-        <updated>2025-12-25T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/why-a-linear-notes-app-is-sufficient/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2025/12/why-simple-notes-app-is-enough.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2025/12/why-simple-notes-app-is-enough.jpg" alt="Write, then walk: Why a simple notes app is sufficient" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">Write, then walk: Why a simple notes app is sufficient</h3>
-                    <p class="gh-card-excerpt is-body">Hi, it's Takuya. I want to share my thoughts and methodology on how to generate new ideas from your notes and memos.
-
-I'm the author of Inkdrop, a Markdown note-taking app mainly designed for software developers with a core focus on simplicity. I might be</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2025-12-25">25 Dec 2025</time>
                 <!--
          --></footer>
         </div>
