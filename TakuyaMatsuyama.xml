@@ -2,9 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.devas.life/</id>
     <title>Takuya Matsuyama — Blog</title>
-    <updated>2026-12-27T15:51:44.238Z</updated>
+    <updated>2026-12-28T19:44:57.510Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w256h256/2023/11/logo-with-white-stroke.png</icon>
+    <entry>
+        <title type="html"><![CDATA[A year-end walk in Kyoto without sightseeing]]></title>
+        <id>https://www.devas.life/kyoto-year-end-walk-2026/</id>
+        <link href="https://www.devas.life/kyoto-year-end-walk-2026/"/>
+        <updated>2026-12-28T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="gh-card-link" href="/kyoto-year-end-walk-2026/">
+            <figure class="gh-card-image">
+                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/12/L1003641-1.jpg 160w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/12/L1003641-1.jpg 320w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/12/L1003641-1.jpg 600w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/12/L1003641-1.jpg 960w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/12/L1003641-1.jpg 1200w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/L1003641-1.jpg 2000w" sizes="640px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/L1003641-1.jpg" alt="A year-end walk in Kyoto without sightseeing">
+            </figure>
+        <div class="gh-card-wrapper">
+                <p class="gh-card-tag">Life</p>
+            <h3 class="gh-card-title is-title">A year-end walk in Kyoto without sightseeing</h3>
+                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here.
+
+The end of the year is getting close, and I've reached a good stopping point with my indie dev work. So I went to Kyoto with my family, the four of us. We also visited places like Nanzen-</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Takuya Matsuyama</span>
+                    <time class="gh-card-date" datetime="2026-12-28">28 Dec 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </a>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Why you should try new tech before you understand it]]></title>
         <id>https://www.devas.life/try-new-tech-before-you-understand-it/</id>
@@ -17,7 +47,7 @@
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/12/cover-1.png 600w,
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/12/cover-1.png 960w,
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/12/cover-1.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/cover-1.png 2000w" sizes="640px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/cover-1.png" alt="Why you should try new tech before you understand it">
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/cover-1.png 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/cover-1.png" alt="Why you should try new tech before you understand it">
             </figure>
         <div class="gh-card-wrapper">
                 <p class="gh-card-tag">Productivity</p>
@@ -191,40 +221,6 @@ I came across a post by Mitchell Hashimoto. He recently started a new company, S
     </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Effective Neovim setup for agentic coding towards 2027]]></title>
-        <id>https://www.devas.life/effective-neovim-setup-for-agentic-coding-towards-2027/</id>
-        <link href="https://www.devas.life/effective-neovim-setup-for-agentic-coding-towards-2027/"/>
-        <updated>2026-11-04T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/effective-neovim-setup-for-agentic-coding-towards-2027/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg" alt="Effective Neovim setup for agentic coding towards 2027">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Tips</p>
-            <h3 class="gh-card-title is-title">Effective Neovim setup for agentic coding towards 2027</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here. In this article, I'm going to share my new Neovim setup, which I built from scratch with an AI agent.
-
-Watch the video tutorial on YouTube:
-
-My Dotfiles is here:
-
-GitHub - craftzdog/dotfiles: My personal dotfilesMy personal dotfiles.</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-11-04">04 Nov 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[New wallpaper pack: Textures of Kyoto]]></title>
         <id>https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/</id>
         <link href="https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/"/>
@@ -273,6 +269,39 @@ GitHub - craftzdog/dotfiles: My personal dotfilesMy personal dotfiles.</p>
              -->
                     <span class="gh-card-author">By Takuya Matsuyama</span>
                     <time class="gh-card-date" datetime="2018-10-15">15 Oct 2018</time>
+                <!--
+         --></footer>
+        </div>
+    </a>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Effective Neovim setup for agentic coding towards 2027]]></title>
+        <id>https://www.devas.life/effective-neovim-setup-for-agentic-coding-towards-2027/</id>
+        <link href="https://www.devas.life/effective-neovim-setup-for-agentic-coding-towards-2027/"/>
+        <updated>2026-11-04T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="gh-card-link" href="/effective-neovim-setup-for-agentic-coding-towards-2027/">
+            <figure class="gh-card-image">
+                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 160w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 320w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 600w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 960w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 1200w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/11/2026-11-01-Neovim-setup---thumb_2.jpg" alt="Effective Neovim setup for agentic coding towards 2027" loading="lazy">
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">Effective Neovim setup for agentic coding towards 2027</h3>
+                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here. In this article, I'm going to share my new Neovim setup, which I built from scratch with an AI agent.
+
+Watch the video tutorial on YouTube:
+
+My Dotfiles is here:
+
+GitHub - craftzdog/dotfiles: My personal dotfilesMy personal dotfiles.</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Takuya Matsuyama</span>
+                    <time class="gh-card-date" datetime="2026-11-04">04 Nov 2026</time>
                 <!--
          --></footer>
         </div>
@@ -601,36 +630,6 @@ The above keyboard is Keychron Q1, which I've been using for</p>
              -->
                     <span class="gh-card-author">By Takuya Matsuyama</span>
                     <time class="gh-card-date" datetime="2026-01-29">29 Jan 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My 2025 indie dev journey review]]></title>
-        <id>https://www.devas.life/my-2025-indie-dev-journey-review/</id>
-        <link href="https://www.devas.life/my-2025-indie-dev-journey-review/"/>
-        <updated>2026-01-14T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/my-2025-indie-dev-journey-review/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/01/2025---year-in-review.jpg 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/01/2025---year-in-review.jpg 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/01/2025---year-in-review.jpg 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/01/2025---year-in-review.jpg 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/01/2025---year-in-review.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/01/2025---year-in-review.jpg 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/01/2025---year-in-review.jpg" alt="My 2025 indie dev journey review" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">My 2025 indie dev journey review</h3>
-                    <p class="gh-card-excerpt is-body">Hi, it’s Takuya.
-
-Happy new year! It’s already mid-January, but I want to look back at my activities in 2025. If I had to sum up last year in one word, it was the year I got the full "unlucky year (Yakudoshi / 厄年)" experience.
-In</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-01-14">14 Jan 2026</time>
                 <!--
          --></footer>
         </div>
