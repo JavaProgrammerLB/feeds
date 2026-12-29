@@ -2,9 +2,39 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.devas.life/</id>
     <title>Takuya Matsuyama — Blog</title>
-    <updated>2026-12-28T19:44:57.510Z</updated>
+    <updated>2026-12-29T16:57:18.645Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w256h256/2023/11/logo-with-white-stroke.png</icon>
+    <entry>
+        <title type="html"><![CDATA[Why I don't rely on agent memory]]></title>
+        <id>https://www.devas.life/why-i-dont-rely-on-agent-memory/</id>
+        <link href="https://www.devas.life/why-i-dont-rely-on-agent-memory/"/>
+        <updated>2026-12-30T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="gh-card-link" href="/why-i-dont-rely-on-agent-memory/">
+            <figure class="gh-card-image">
+                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/12/cover-2.png 160w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/12/cover-2.png 320w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/12/cover-2.png 600w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/12/cover-2.png 960w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/12/cover-2.png 1200w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/cover-2.png 2000w" sizes="640px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/cover-2.png" alt="Why I don't rely on agent memory">
+            </figure>
+        <div class="gh-card-wrapper">
+                <p class="gh-card-tag">Productivity</p>
+            <h3 class="gh-card-title is-title">Why I don't rely on agent memory</h3>
+                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here. I'm the solo developer of Inkdrop, a note-taking app for people who develop with AI.
+
+How much do you rely on your coding agent's memory? I mean the feature that automatically remembers what it learned</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Takuya Matsuyama</span>
+                    <time class="gh-card-date" datetime="2026-12-30">30 Dec 2026</time>
+                <!--
+         --></footer>
+        </div>
+    </a>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[A year-end walk in Kyoto without sightseeing]]></title>
         <id>https://www.devas.life/kyoto-year-end-walk-2026/</id>
@@ -17,7 +47,7 @@
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/12/L1003641-1.jpg 600w,
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/12/L1003641-1.jpg 960w,
                             https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/12/L1003641-1.jpg 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/L1003641-1.jpg 2000w" sizes="640px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/L1003641-1.jpg" alt="A year-end walk in Kyoto without sightseeing">
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/12/L1003641-1.jpg 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/12/L1003641-1.jpg" alt="A year-end walk in Kyoto without sightseeing">
             </figure>
         <div class="gh-card-wrapper">
                 <p class="gh-card-tag">Life</p>
@@ -186,41 +216,6 @@ This week, I restructured my agentic note app's monorepo so that my coding agent
     </a>]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I moved 39 repos into a monorepo to boost agentic coding]]></title>
-        <id>https://www.devas.life/i-moved-my-projects-into-a-monorepo-for-better-agentic-coding/</id>
-        <link href="https://www.devas.life/i-moved-my-projects-into-a-monorepo-for-better-agentic-coding/"/>
-        <updated>2026-11-14T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/i-moved-my-projects-into-a-monorepo-for-better-agentic-coding/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 2000w" sizes="320px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png" alt="I moved 39 repos into a monorepo to boost agentic coding">
-            </figure>
-        <div class="gh-card-wrapper">
-                <p class="gh-card-tag">Tips</p>
-            <h3 class="gh-card-title is-title">I moved 39 repos into a monorepo to boost agentic coding</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here.
-
-I recently moved my projects into a monorepo to speed up my agentic coding.
-
-
-Rethinking how I work with agents, from repository structures
-
-I came across a post by Mitchell Hashimoto. He recently started a new company, Superlogical, which builds</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-11-14">14 Nov 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[New wallpaper pack: Textures of Kyoto]]></title>
         <id>https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/</id>
         <link href="https://www.devas.life/new-wallpaper-pack-textures-of-kyoto/"/>
@@ -269,6 +264,40 @@ I came across a post by Mitchell Hashimoto. He recently started a new company, S
              -->
                     <span class="gh-card-author">By Takuya Matsuyama</span>
                     <time class="gh-card-date" datetime="2018-10-15">15 Oct 2018</time>
+                <!--
+         --></footer>
+        </div>
+    </a>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I moved 39 repos into a monorepo to boost agentic coding]]></title>
+        <id>https://www.devas.life/i-moved-my-projects-into-a-monorepo-for-better-agentic-coding/</id>
+        <link href="https://www.devas.life/i-moved-my-projects-into-a-monorepo-for-better-agentic-coding/"/>
+        <updated>2026-11-14T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<a class="gh-card-link" href="/i-moved-my-projects-into-a-monorepo-for-better-agentic-coding/">
+            <figure class="gh-card-image">
+                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 160w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 320w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 600w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 960w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 1200w,
+                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/11/CleanShot-2026-11-14-at-00.33.20@2x.png" alt="I moved 39 repos into a monorepo to boost agentic coding" loading="lazy">
+            </figure>
+        <div class="gh-card-wrapper">
+            <h3 class="gh-card-title is-title">I moved 39 repos into a monorepo to boost agentic coding</h3>
+                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya here.
+
+I recently moved my projects into a monorepo to speed up my agentic coding.
+
+
+Rethinking how I work with agents, from repository structures
+
+I came across a post by Mitchell Hashimoto. He recently started a new company, Superlogical, which builds</p>
+            <footer class="gh-card-meta">
+<!--
+             -->
+                    <span class="gh-card-author">By Takuya Matsuyama</span>
+                    <time class="gh-card-date" datetime="2026-11-14">14 Nov 2026</time>
                 <!--
          --></footer>
         </div>
@@ -603,33 +632,6 @@ The above keyboard is Keychron Q1, which I've been using for</p>
              -->
                     <span class="gh-card-author">By Takuya Matsuyama</span>
                     <time class="gh-card-date" datetime="2026-02-06">06 Feb 2026</time>
-                <!--
-         --></footer>
-        </div>
-    </a>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Note-driven agentic coding workflow using Claude Code and Inkdrop]]></title>
-        <id>https://www.devas.life/note-driven-agentic-coding-workflow-using-claude-code-and-inkdrop/</id>
-        <link href="https://www.devas.life/note-driven-agentic-coding-workflow-using-claude-code-and-inkdrop/"/>
-        <updated>2026-01-29T00:00:00.000Z</updated>
-        <content type="html"><![CDATA[<a class="gh-card-link" href="/note-driven-agentic-coding-workflow-using-claude-code-and-inkdrop/">
-            <figure class="gh-card-image">
-                <img srcset="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w160/format/webp/2026/01/Note-driven-agentic-coding.png 160w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w320/format/webp/2026/01/Note-driven-agentic-coding.png 320w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/format/webp/2026/01/Note-driven-agentic-coding.png 600w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w960/format/webp/2026/01/Note-driven-agentic-coding.png 960w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w1200/format/webp/2026/01/Note-driven-agentic-coding.png 1200w,
-                            https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w2000/format/webp/2026/01/Note-driven-agentic-coding.png 2000w" sizes="auto, (max-width: 1199px) 100vw, 980px" src="https://storage.ghost.io/c/d0/bc/d0bc0a46-ecd4-4f66-8377-998e00d2e3f7/content/images/size/w600/2026/01/Note-driven-agentic-coding.png" alt="Note-driven agentic coding workflow using Claude Code and Inkdrop" loading="lazy">
-            </figure>
-        <div class="gh-card-wrapper">
-            <h3 class="gh-card-title is-title">Note-driven agentic coding workflow using Claude Code and Inkdrop</h3>
-                    <p class="gh-card-excerpt is-body">Hey, what's up? It's Takuya. I came up with another AI coding workflow that is note-driven, using Claude Code and Inkdrop. When I was using Claude Code's plan mode, I found the generated plans hard to read on the terminal because the CLI</p>
-            <footer class="gh-card-meta">
-<!--
-             -->
-                    <span class="gh-card-author">By Takuya Matsuyama</span>
-                    <time class="gh-card-date" datetime="2026-01-29">29 Jan 2026</time>
                 <!--
          --></footer>
         </div>
